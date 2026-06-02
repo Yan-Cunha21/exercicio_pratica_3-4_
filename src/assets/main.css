@@ -1,0 +1,33 @@
+:root {
+  --bg: #0e0e12;
+  --surface: #18181f;
+  --surface-2: #22222c;
+  --border: #2c2c38;
+  --accent: #7c6dfa;
+  --accent-light: rgba(124, 109, 250, 0.15);
+  --text: #ededf5;
+  --text-muted: #7070888;
+  --text-sub: #888899;
+  --success: #4ade80;
+  --error: #f87171;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+#app {
+  width: 100%;
+  max-width: 480px;
+}
